@@ -1,0 +1,14 @@
+{
+  "name": "staytonight",
+  "description": "StayTonight: Compare hotels and real costs.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "staytonight",
+      "source": "./",
+      "description": "Compare hotels and real costs: find stays, quote night, loyalty break-even, build booking request, stay reminders, trip plan."
+    }
+  ]
+}

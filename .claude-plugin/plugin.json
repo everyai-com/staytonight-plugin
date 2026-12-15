@@ -1,0 +1,32 @@
+{
+  "name": "staytonight",
+  "version": "1.0.0",
+  "description": "Compare hotels and real costs: find stays, quote night, loyalty break-even, build booking request, stay reminders, trip plan.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://stay-tonight.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/staytonight-plugin",
+  "license": "MIT",
+  "keywords": [
+    "booking",
+    "break-even",
+    "build",
+    "find",
+    "loyalty",
+    "night",
+    "plan",
+    "quote",
+    "reminders",
+    "request",
+    "stay",
+    "stays",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "StayTonight",
+  "documentationUrl": "https://stay-tonight.magicteams.ai/",
+  "supportUrl": "https://stay-tonight.magicteams.ai/support",
+  "privacyPolicyUrl": "https://stay-tonight.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://stay-tonight.magicteams.ai/terms"
+}

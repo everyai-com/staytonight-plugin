@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "staytonight": {
+      "type": "http",
+      "url": "https://stay-tonight.magicteams.ai/mcp"
+    }
+  }
+}
